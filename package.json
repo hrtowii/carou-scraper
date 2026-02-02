@@ -1,0 +1,36 @@
+{
+  "name": "carou-scraper",
+  "version": "1.0.0",
+  "description": "A Node.js scraper for Carousell.sg product listings using Playwright",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "carou-scraper": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "bun run dist/index.js",
+    "dev": "bun src/index.ts",
+    "bot": "bun src/bot.ts",
+    "test": "bun src/index.ts \"crt tv\" --output=test.json --headless=false"
+  },
+  "keywords": [
+    "scraper",
+    "carousell",
+    "playwright",
+    "web-scraping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "grammy": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
