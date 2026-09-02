@@ -3,11 +3,11 @@ import type { ScraperOptions, ScrapeOptions, Listing, ScrapeResult, Selectors } 
 
 const selectors: Selectors = {
   listingCard: '[data-testid^="listing-card-"]',
-  title: 'a[class*="D_mf"] p[style*="--max-line: 2"]',
-  price: 'p[class*="D_mi"][title]',
-  condition: 'p.D_mm.D_mn.D_mr.D_mt.D_mx.D_mz.D_mj',
+  title: 'a[href*="/p/"] > p:first-of-type',
+  price: 'a[href*="/p/"] p[title^="S$"]',
+  condition: 'a[href*="/p/"] > p:nth-of-type(2)',
   seller: '[data-testid="listing-card-text-seller-name"]',
-  link: 'a[href*="/p/"]',
+  link: 'a[href^="/p/"]',
   likes: '[data-testid="listing-card-btn-like"] span'
 };
 
